@@ -1,1 +1,2 @@
 Sitemap: https://cpcpcp106-coder.github.io/Per-Me/sitemap.xml
+Sitemap: https://per-me-letture-guide.cpcpcp106.chatgpt.site/mappe/sitemap.xml
